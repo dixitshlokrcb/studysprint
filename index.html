@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Study Sprint | Gemini Edition</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="https://cdn.jsdelivr.net/npm/canvas-confetti@1.6.0/dist/confetti.browser.min.js"></script>
+</head>
+<body>
+    <div class="glass-wrapper">
+        <div class="container">
+            <header>
+                <div class="logo">⚡</div>
+                <h1>Study<span>Sprint</span></h1>
+                <p>Elevate your engineering notes with AI-powered active recall.</p>
+            </header>
+
+            <div class="input-card">
+                <div class="input-group">
+                    <label>Study Material</label>
+                    <textarea id="studyText" placeholder="Paste your engineering notes here..."></textarea>
+                </div>
+                
+                <button id="generateBtn">
+                    <span>Generate Intelligence</span>
+                </button>
+            </div> 
+
+            <div class="mastery-section">
+                <div class="progress-info">
+                    <span>Course Mastery</span>
+                    <span id="progressText">0% Completed</span>
+                </div>
+                <div class="progress-container">
+                    <div class="progress-bar" id="progressBar"></div>
+                </div>
+            </div>
+
+            <div id="flashcardGrid" class="grid"></div>
+        </div>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
